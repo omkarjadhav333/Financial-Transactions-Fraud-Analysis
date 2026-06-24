@@ -1,0 +1,3 @@
+type,fraud_transactions,avg_amount,total_amount
+TRANSFER,1910,2971970.06,5676462809.09
+CASH_OUT,1893,2955417.51,5594605345.37

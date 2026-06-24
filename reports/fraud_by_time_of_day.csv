@@ -1,0 +1,5 @@
+time_of_day,total_transactions,fraud_count,fraud_rate_pct,avg_amount
+Night,44435,2051,4.6157,168707.37
+Morning,1674556,2071,0.1237,200814.5
+Evening,1856742,1998,0.1076,139487.94
+Afternoon,2786871,2077,0.0745,194349.93

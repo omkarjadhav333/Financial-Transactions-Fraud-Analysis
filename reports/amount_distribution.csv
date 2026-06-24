@@ -1,0 +1,6 @@
+amount_range,total_transactions,fraud_count,fraud_rate_pct
+Over 1M,130626,2706,2.0716
+100K - 1M,2706738,3800,0.1404
+10K - 100K,2239253,1429,0.0638
+Under 1K,142626,42,0.0294
+1K - 10K,1143361,220,0.0192

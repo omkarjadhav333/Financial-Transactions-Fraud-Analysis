@@ -1,0 +1,2 @@
+total_transactions,total_fraud,overall_fraud_rate_pct,total_fraud_amount,avg_fraud_amount,max_fraud_amount,balance_mismatch_count
+6362604,8197,0.1288,12056415427.84,1470832.67,10000000.0,1520581
